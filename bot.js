@@ -9,10 +9,13 @@ http.createServer((req, res) => {
 
 function createBot() {
   const bot = mineflayer.createBot({
-    host: 'WildCavern72.minefort.com',
-    username: 'Bot_Surrender',
-    auth: 'offline'
-  })
+  host: 'WildCavern72.minefort.com',
+  username: 'Bot_Surrender',
+  version: '1.21.4',
+  auth: 'offline'
+})
+
+  
 
   bot.on('spawn', () => {
     console.log('Бот успешно зашел на сервер!')
